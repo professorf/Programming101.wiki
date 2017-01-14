@@ -17,4 +17,4 @@ A PC running Windows 10. Sorry, Macs are for hipsters.
 * [Key Mental Models](https://github.com/professorf/Programming101/wiki/Key-Mental-Models)
 * [Software Installation](https://github.com/professorf/Programming101/wiki/Downloading-Visual-Studio)
 * [Testing Your Installation](https://github.com/professorf/Programming101/wiki/Your-First-Visual-Studio-Program:-Hello-World)
-* [Zipping Your Homework Folder]()
+* [Zipping Your Homework Folder](https://github.com/professorf/Programming101/wiki/Zipping-Your-Homework-Folder)
