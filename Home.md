@@ -16,3 +16,4 @@ A PC running Windows 10. Sorry, Macs are for hipsters.
 ## Week 1
 * [Key Mental Models](https://github.com/professorf/Programming101/wiki/Key-Mental-Models)
 * [Software Installation](https://github.com/professorf/Programming101/wiki/Downloading-Visual-Studio)
+* [Testing Your Installation]()
