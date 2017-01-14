@@ -31,4 +31,8 @@
 11. Run your program by clicking the green run arrow, near the middle of the screen
 ![](https://github.com/professorf/Programming101/blob/master/Step1.11a.png)
 
-*You're done!*
+12. Switch windows back to Visual Studio (not shown) and click the red stop icon near the middle of the screen
+![](https://github.com/professorf/Programming101/blob/master/Step1.12a.png)
+
+_You're done!_
+
