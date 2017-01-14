@@ -13,21 +13,21 @@
 5. Click the OK button
 ![](https://github.com/professorf/Programming101/blob/master/Step1.5a.png)
 
-6. Right-Click over the globe icon & expand  Add > Add New Item
+6. Right-Click over the globe icon & expand  Add > Add New Item…
 ![](https://github.com/professorf/Programming101/blob/master/Step1.6a.png)
 
-7. Click on Add New Item
+7. Click on Add New Item…
 ![](https://github.com/professorf/Programming101/blob/master/Step1.7a.png)
 
-8. Change the file name to Homework 1 
+8. Change the file name to HelloWorld
 ![](https://github.com/professorf/Programming101/blob/master/Step1.8a.png)
 
-9. &c
+9. Click the Add button, this creates the file HelloWorld.html (see right panel)
 ![](https://github.com/professorf/Programming101/blob/master/Step1.9a.png)
 
-10. &c
+10. Add Hello World (Your Name) in between the <body> </body> tags
 ![](https://github.com/professorf/Programming101/blob/master/Step1.10a.png)
 
-11. &c
+11. Run your program by clicking the green run arrow, near the middle of the screen
 ![](https://github.com/professorf/Programming101/blob/master/Step1.11a.png)
 
