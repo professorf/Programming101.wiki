@@ -8,8 +8,9 @@ Take Programming 102 (MGMT 331) if you want to know how to create database-drive
 A PC running Windows 10. Sorry, Macs are for hipsters.
 
 #Readings
-[Reference Materials](https://github.com/professorf/Programming101/wiki/Reference-Readings)
-[Software](https://www.visualstudio.com/vs/)
+
+* [Reference Materials](https://github.com/professorf/Programming101/wiki/Reference-Readings)
+* [Software](https://www.visualstudio.com/vs/)
 
 # Outline
 ## Week 1
