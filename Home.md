@@ -5,4 +5,5 @@ This is essentially the course I teach at the University of New Mexico for busin
 You learn how to create database-driven web apps.
 
 # Outline
-(Software Installation)[]
+(Key Mental Models)[https://github.com/professorf/Programming101/wiki/Key-Mental-Models]
+(Software Installation)[https://github.com/professorf/Programming101/wiki/Downloading-Visual-Studio]
