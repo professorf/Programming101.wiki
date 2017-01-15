@@ -4,6 +4,9 @@ This is essentially the course I teach at the University of New Mexico for busin
 
 Take Programming 102 (MGMT 331) if you want to know how to create web services and mobile apps. It builds on everything you learn in the course.
 
+#Introductory Video
+<iframe src="https://www.youtube.com/watch?v=CksZYMHKgRc"></iframe>
+
 #Requirements
 A PC running Windows 10. Sorry, Macs are for hipsters.
 
