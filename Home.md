@@ -22,3 +22,7 @@ A PC running Windows 10. Sorry, Macs are for hipsters.
 * [Software Installation](https://github.com/professorf/Programming101/wiki/Downloading-Visual-Studio)
 * [Testing Your Installation](https://github.com/professorf/Programming101/wiki/Your-First-Visual-Studio-Program:-Hello-World)
 * [Zipping Your Homework Folder](https://github.com/professorf/Programming101/wiki/Zipping-Your-Homework-Folder)
+
+## Week 2
+* [Basic HTML] ()
+* [Basic HTML Form Controls] ()
