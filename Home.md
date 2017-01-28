@@ -26,3 +26,6 @@ A PC running Windows 10. Sorry, Macs are for hipsters.
 ## Week 2
 * [Basic HTML] (https://github.com/professorf/Programming101/wiki/Basic-HTML)
 * [Basic HTML Form Controls] (https://github.com/professorf/Programming101/wiki/Basic-HTML-Form-Controls)
+
+## Week 3
+* [Programming Equations] (https://github.com/professorf/Programming101/wiki/Programming-Equations)
