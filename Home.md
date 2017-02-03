@@ -40,3 +40,5 @@ A PC running Windows 10. Sorry, Macs are for hipsters.
 ## Week 4
 * [Lecture Notes: Programming Conditionals] (https://github.com/professorf/Programming101/wiki/Programming-Conditionals)
 * [Reading: Control Flow] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling)
+* [Reading: If … Else] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else)
+* [Reading: Switch] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch)
