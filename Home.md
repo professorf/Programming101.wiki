@@ -28,4 +28,11 @@ A PC running Windows 10. Sorry, Macs are for hipsters.
 * [Basic HTML Form Controls] (https://github.com/professorf/Programming101/wiki/Basic-HTML-Form-Controls)
 
 ## Week 3
-* [Programming Equations] (https://github.com/professorf/Programming101/wiki/Programming-Equations)
+* [Lecture Notes: Programming Equations] (https://github.com/professorf/Programming101/wiki/Programming-Equations)
+* [Reading: JavaScript Guide] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+* [Reading: JavaScript Reference] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
+* [Reading: JavaScript Expressions & Operators] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators)
+
+## Week 4
+* [Lecture Notes: Programming Conditionals] (https://github.com/professorf/Programming101/wiki/Programming-Conditionals)
+* [Reading: Control Flow] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling)
