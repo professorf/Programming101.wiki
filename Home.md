@@ -28,6 +28,8 @@ A PC running Windows 10. Sorry, Macs are for hipsters.
 * [Lecture Notes: Basic HTML Form Controls] (https://github.com/professorf/Programming101/wiki/Basic-HTML-Form-Controls)
 * [Reference: HTML] (https://www.w3.org/community/webed/wiki/HTML/Elements)
 * [Reference: CSS] (http://www.w3.org/TR/CSS2/propidx.html)
+* [Tutorials: HTML] (https://www.w3.org/community/webed/wiki/HTML/Learn)
+* [Tutorials: CSS] (https://www.w3.org/community/webed/wiki/CSS/Training)
 
 ## Week 3
 * [Lecture Notes: Programming Equations] (https://github.com/professorf/Programming101/wiki/Programming-Equations)
