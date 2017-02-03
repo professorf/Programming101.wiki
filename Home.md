@@ -24,8 +24,10 @@ A PC running Windows 10. Sorry, Macs are for hipsters.
 * [Zipping Your Homework Folder](https://github.com/professorf/Programming101/wiki/Zipping-Your-Homework-Folder)
 
 ## Week 2
-* [Basic HTML] (https://github.com/professorf/Programming101/wiki/Basic-HTML)
-* [Basic HTML Form Controls] (https://github.com/professorf/Programming101/wiki/Basic-HTML-Form-Controls)
+* [Lecture Notes: Basic HTML] (https://github.com/professorf/Programming101/wiki/Basic-HTML)
+* [Lecture Notes: Basic HTML Form Controls] (https://github.com/professorf/Programming101/wiki/Basic-HTML-Form-Controls)
+* [Reference: HTML] (https://www.w3.org/community/webed/wiki/HTML/Elements)
+* [Reference: CSS] (http://www.w3.org/TR/CSS2/propidx.html)
 
 ## Week 3
 * [Lecture Notes: Programming Equations] (https://github.com/professorf/Programming101/wiki/Programming-Equations)
