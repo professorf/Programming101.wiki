@@ -42,3 +42,6 @@ A PC running Windows 10. Sorry, Macs are for hipsters.
 * [Reading: Control Flow] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling)
 * [Reading: If … Else] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else)
 * [Reading: Switch] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch)
+
+## Week 5
+* [Lecture Notes: Programming Loops] (https://github.com/professorf/Programming101/wiki/Lecture-Notes:-Programming-Loops)
