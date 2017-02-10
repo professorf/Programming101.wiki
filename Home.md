@@ -45,3 +45,4 @@ A PC running Windows 10. Sorry, Macs are for hipsters.
 
 ## Week 5
 * [Lecture Notes: Programming Loops] (https://github.com/professorf/Programming101/wiki/Lecture-Notes:-Programming-Loops)
+* [Reading: Loops & Iteration] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
