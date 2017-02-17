@@ -290,3 +290,226 @@ total=price+tax;
 ## Step 8. Replace block of code with function call
 `?`
 
+# ANSWER SELF-TEST 1.  CONVERT A SINGLE LINE OF CODE INTO A FUNCTION
+
+## Step 1. Find a block of code that you want to turn into a function
+``` javascript
+total=price+tax;
+```
+
+## Step 2. Determine a function name
+``` javascript
+computeTotal
+```
+
+## Step 3. Determine input parameters
+``` javascript
+price, tax
+```
+
+## Step 4. Create the function skeleton
+``` javascript
+function computeTotal(price, tax)
+{
+}
+```
+
+## Step 5. Copy the block of code (from step 1) into the function body
+``` javascript
+function computeTotal(price, tax)
+{
+total= price+tax;
+}
+```
+
+## Step 6. Declare any variables that are not parameters
+``` javascript
+function computeTotal(price, tax)
+{
+var total;
+total= price+tax;
+}
+```
+
+## Step 7. Return a result
+``` javascript
+function computeTotal(price, tax)
+{
+var total;
+total= price+tax;
+return total;
+}
+```
+
+## Step 8. Replace block of code with function call
+``` javascript
+total=computeTotal(price,tax)
+```
+
+# SELF-TEST 1: BEFORE
+``` javascript
+<!doctype html>
+<html>
+<head>
+<script>
+
+
+
+
+
+
+function calcSales()
+{
+var price,taxrate,tax,total;//DECLARE VARIABLES
+// INPUT
+if (inState.value=="NM")
+{
+	taxrate=0.075;
+}
+else if (inState.value=="NY")
+{
+	taxrate=0.09;	
+}
+else if (inState.value=="CA")
+{
+	taxrate=0.10;
+}
+else
+{
+	taxrate=0;
+}
+if (inItem.value=="shirts")
+{
+	price=10;
+}
+else if(inItem.value=="pants")
+{
+	price=20;
+}
+else if(inItem.value=="shoes")
+{
+	price=5;
+}
+else
+{
+	price=0
+}
+//PROCESSING
+tax=price*taxrate;
+total=price+tax;
+
+//OUTPUT
+spTax.innerHTML=tax;
+spTotal.innerHTML=total;
+}
+</script>
+<style>
+</style>
+</head>
+<body>
+<span>Sales Calculator</span><br><br>
+<span>Enter Item</span>
+<select id="inItem">
+<option>shirts</option>
+<option>pants</option>
+<option>shoes</option>
+</select>
+<br/>
+<span>Enter State (2-Letter Code):</span>
+<select id="inState">
+<option>NM</option>
+<option>NY</option>
+<option>CA</option>
+</select>
+<br/>
+<span>Sales Tax:$</span><span id="spTax"></span><br/>
+<span>Totalw/Tax:$</span><span id="spTotal"></span><br/>
+<input type="button" value="Calculate Sales" onClick="calcSales()"/><br/>
+<a href="index.html">Home</a>
+</body>
+</html>
+```
+
+# SELF-TEST 1: AFTER
+``` javascript
+<!doctype html>
+<html>
+<head>
+<script>
+function computeTotal(price, tax)
+{
+var total;
+total= price+tax;
+return total;
+}
+function calcSales()
+{
+var price,taxrate,tax,total;//DECLARE VARIABLES
+// INPUT
+if (inState.value=="NM")
+{
+	taxrate=0.075;
+}
+else if (inState.value=="NY")
+{
+	taxrate=0.09;	
+}
+else if (inState.value=="CA")
+{
+	taxrate=0.10;
+}
+else
+{
+	taxrate=0;
+}
+if (inItem.value=="shirts")
+{
+	price=10;
+}
+else if(inItem.value=="pants")
+{
+	price=20;
+}
+else if(inItem.value=="shoes")
+{
+	price=5;
+}
+else
+{
+	price=0
+}
+//PROCESSING
+tax=price*taxrate;
+total=computeTotal(price,tax);
+
+//OUTPUT
+spTax.innerHTML=tax;
+spTotal.innerHTML=total;
+}
+</script>
+<style>
+</style>
+</head>
+<body>
+<span>Sales Calculator</span><br><br>
+<span>Enter Item</span>
+<select id="inItem">
+<option>shirts</option>
+<option>pants</option>
+<option>shoes</option>
+</select>
+<br/>
+<span>Enter State (2-Letter Code):</span>
+<select id="inState">
+<option>NM</option>
+<option>NY</option>
+<option>CA</option>
+</select>
+<br/>
+<span>Sales Tax:$</span><span id="spTax"></span><br/>
+<span>Totalw/Tax:$</span><span id="spTotal"></span><br/>
+<input type="button" value="Calculate Sales" onClick="calcSales()"/><br/>
+<a href="index.html">Home</a>
+</body>
+</html>
+```
