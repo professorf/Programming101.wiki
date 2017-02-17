@@ -863,3 +863,1234 @@ return taxrate;
 ``` javascript
 taxrate= convertStateToTaxRate(inState);
 ```
+
+# IF EXAMPLE: BEFORE 
+``` javascript
+<!doctype html>
+<html>
+<head>
+<script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+function calcSales()
+{
+var price,taxrate,tax,total;//DECLARE VARIABLES
+// INPUT
+if (inState.value=="NM")
+{
+	taxrate=0.075;
+}
+else if (inState.value=="NY")
+{
+	taxrate=0.09;	
+}
+else if (inState.value=="CA")
+{
+	taxrate=0.10;
+}
+else
+{
+	taxrate=0;
+}
+if (inItem.value=="shirts")
+{
+	price=10;
+}
+else if(inItem.value=="pants")
+{
+	price=20;
+}
+else if(inItem.value=="shoes")
+{
+	price=5;
+}
+else
+{
+	price=0
+}
+//PROCESSING
+tax=price*taxrate;
+total=price+tax;
+
+//OUTPUT
+spTax.innerHTML=tax;
+spTotal.innerHTML=total;
+}
+</script>
+<style>
+</style>
+</head>
+<body>
+<span>Sales Calculator</span><br><br>
+<span>Enter Item</span>
+<select id="inItem">
+<option>shirts</option>
+<option>pants</option>
+<option>shoes</option>
+</select>
+<br/>
+<span>Enter State (2-Letter Code):</span>
+<select id="inState">
+<option>NM</option>
+<option>NY</option>
+<option>CA</option>
+</select>
+<br/>
+<span>Sales Tax:$</span><span id="spTax"></span><br/>
+<span>Totalw/Tax:$</span><span id="spTotal"></span><br/>
+<input type="button" value="Calculate Sales" onClick="calcSales()"/><br/>
+<a href="index.html">Home</a>
+</body>
+</html>
+```
+# IF EXAMPLE: AFTER
+``` javascript
+<!doctype html>
+<html>
+<head>
+<script>
+function convertStateToTaxRate(inState)
+{
+var taxrate;
+if (inState.value=="NM")
+{
+	taxrate=0.075;
+}
+else if (inState.value=="NY")
+{
+	taxrate=0.09;	
+}
+else if (inState.value=="CA")
+{
+	taxrate=0.10;
+}
+else
+{
+	taxrate=0;
+}
+return taxrate;
+}
+
+function calcSales()
+{
+var price,taxrate,tax,total;//DECLARE VARIABLES
+// INPUT
+taxrate=convertStateToTaxRate(inState);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+if (inItem.value=="shirts")
+{
+	price=10;
+}
+else if(inItem.value=="pants")
+{
+	price=20;
+}
+else if(inItem.value=="shoes")
+{
+	price=5;
+}
+else
+{
+	price=0
+}
+//PROCESSING
+tax=price*taxrate;
+total=price+tax;
+
+//OUTPUT
+spTax.innerHTML=tax;
+spTotal.innerHTML=total;
+}
+</script>
+<style>
+</style>
+</head>
+<body>
+<span>Sales Calculator</span><br><br>
+<span>Enter Item</span>
+<select id="inItem">
+<option>shirts</option>
+<option>pants</option>
+<option>shoes</option>
+</select>
+<br/>
+<span>Enter State (2-Letter Code):</span>
+<select id="inState">
+<option>NM</option>
+<option>NY</option>
+<option>CA</option>
+</select>
+<br/>
+<span>Sales Tax:$</span><span id="spTax"></span><br/>
+<span>Totalw/Tax:$</span><span id="spTotal"></span><br/>
+<input type="button" value="Calculate Sales" onClick="calcSales()"/><br/>
+<a href="index.html">Home</a>
+</body>
+</html>
+```
+
+# SELF-TEST 2.  CONVERT AN IF-BLOCK (CONDITIONAL BLOCK) OF CODE INTO A FUNCTION
+
+## Step 1. Find a block of code that you want to turn into a function
+``` javascript
+if (inItem.value=="shirts")
+{
+	price=10;
+}
+else if(inItem.value=="pants")
+{
+	price=20;
+}
+else if(inItem.value=="shoes")
+{
+	price=5;
+}
+else
+{
+	price=0
+}
+```
+
+## Step 2. Determine a function name
+`?`
+
+## Step 3. Determine input parameters
+`?`
+
+## Step 4. Create the function skeleton
+`?`
+
+## Step 5. Copy the block of code (from step 1) into the function body
+`?`
+
+## Step 6. Declare any variables that are not parameters
+`?`
+
+## Step 7. Return a result
+`?`
+
+## Step 8. Replace block of code with function call
+`?`
+
+# ANSWER SELF-TEST 2. CONVERT AN IF-BLOCK (CONDITIONAL BLOCK) OF CODE INTO A FUNCTION
+## Step 1. Find a block of code that you want to turn into a function
+``` javascript
+if (inItem.value=="shirts")
+{
+	price=10;
+}
+else if(inItem.value=="pants")
+{
+	price=20;
+}
+else if(inItem.value=="shoes")
+{
+	price=5;
+}
+else
+{
+	price=0
+}
+```
+
+## Step 2. Determine a function name
+``` javascript
+convertItemToPrice
+```
+
+## Step 3. Determine input parameters
+``` javascript
+inItem 
+```
+(because it does not appear in any equations! In a comparison, yes, but not an equation)
+
+## Step 4. Create the function skeleton
+``` javascript
+function convertItemToPrice(inItem)
+{
+}
+```
+
+## Step 5. Copy the block of code (from step 1) into the function body
+``` javascript
+function convertItemToPrice(inItem)
+{
+if (inItem.value=="shirts")
+{
+	price=10;
+}
+else if (inItem.value=="pants")
+{
+	price=20;
+}
+else if (inItem.value=="shoes")
+{
+	price=5;
+}
+else
+{
+	price=0
+}
+}
+```
+
+## Step 6. Declare any variables that are not parameters
+``` javascript
+function convertItemToPrice(inItem)
+{
+var price;
+if (inItem.value=="shirts")
+{
+	price=10;
+}
+else if (inItem.value=="pants")
+{
+	price=20;
+}
+else if (inItem.value=="shoes")
+{
+	price=5;
+}
+else
+{
+	price=0
+}
+}
+```
+
+## Step 7. Return a result
+``` javascript
+function convertItemToPrice(inItem)
+{
+var price;
+if (inItem.value=="shirts")
+{
+	price=10;
+}
+else if (inItem.value=="pants")
+{
+	price=20;
+}
+else if (inItem.value=="shoes")
+{
+	price=5;
+}
+else
+{
+	price=0
+}
+return price;
+}
+```
+
+## Step 8. Replace block of code with function call
+``` javascript
+price= convertItemToPrice(inItem);
+```
+
+# SELF TEST 2: BEFORE
+``` javascript
+<!doctype html>
+<html>
+<head>
+<script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+function calcSales()
+{
+var price,taxrate,tax,total;//DECLARE VARIABLES
+// INPUT
+if (inState.value=="NM")
+{
+	taxrate=0.075;
+}
+else if (inState.value=="NY")
+{
+	taxrate=0.09;	
+}
+else if (inState.value=="CA")
+{
+	taxrate=0.10;
+}
+else
+{
+	taxrate=0;
+}
+if (inItem.value=="shirts")
+{
+	price=10;
+}
+else if(inItem.value=="pants")
+{
+	price=20;
+}
+else if(inItem.value=="shoes")
+{
+	price=5;
+}
+else
+{
+	price=0
+}
+//PROCESSING
+tax=price*taxrate;
+total=price+tax;
+
+//OUTPUT
+spTax.innerHTML=tax;
+spTotal.innerHTML=total;
+}
+</script>
+<style>
+</style>
+</head>
+<body>
+<span>Sales Calculator</span><br><br>
+<span>Enter Item</span>
+<select id="inItem">
+<option>shirts</option>
+<option>pants</option>
+<option>shoes</option>
+</select>
+<br/>
+<span>Enter State (2-Letter Code):</span>
+<select id="inState">
+<option>NM</option>
+<option>NY</option>
+<option>CA</option>
+</select>
+<br/>
+<span>Sales Tax:$</span><span id="spTax"></span><br/>
+<span>Totalw/Tax:$</span><span id="spTotal"></span><br/>
+<input type="button" value="Calculate Sales" onClick="calcSales()"/><br/>
+<a href="index.html">Home</a>
+</body>
+</html>
+``` 
+
+# SELF TEST 2: AFTER
+``` javascript
+<!doctype html>
+<html>
+<head>
+<script>
+function convertItemToPrice(inItem)
+{
+var price;
+if (inItem.value=="shirts")
+{
+	price=10;
+}
+else if (inItem.value=="pants")
+{
+	price=20;
+}
+else if (inItem.value=="shoes")
+{
+	price=5;
+}
+else
+{
+	price=0
+}
+return price;
+}
+
+function calcSales()
+{
+var price,taxrate,tax,total;//DECLARE VARIABLES
+// INPUT
+if (inState.value=="NM")
+{
+	taxrate=0.075;
+}
+else if (inState.value=="NY")
+{
+	taxrate=0.09;	
+}
+else if (inState.value=="CA")
+{
+	taxrate=0.10;
+}
+else
+{
+	taxrate=0;
+}
+price= convertItemToPrice(inItem);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//PROCESSING
+tax=price*taxrate;
+total=price+tax;
+
+//OUTPUT
+spTax.innerHTML=tax;
+spTotal.innerHTML=total;
+}
+</script>
+<style>
+</style>
+</head>
+<body>
+<span>Sales Calculator</span><br><br>
+<span>Enter Item</span>
+<select id="inItem">
+<option>shirts</option>
+<option>pants</option>
+<option>shoes</option>
+</select>
+<br/>
+<span>Enter State (2-Letter Code):</span>
+<select id="inState">
+<option>NM</option>
+<option>NY</option>
+<option>CA</option>
+</select>
+<br/>
+<span>Sales Tax:$</span><span id="spTax"></span><br/>
+<span>Totalw/Tax:$</span><span id="spTotal"></span><br/>
+<input type="button" value="Calculate Sales" onClick="calcSales()"/><br/>
+<a href="index.html">Home</a>
+</body>
+</html>
+```
+
+# ALL THE SINGLE-LINE FUNCTIONS AND CONDITIONAL-FUNCTIONS TOGETHER (TASK 1 SOLUTION!)
+``` javascript
+<!doctype html>
+<html>
+<head>
+<script>
+
+function computeTax(price,taxrate)
+{
+var tax;
+
+    tax=price*taxrate;
+
+    return tax;
+}
+
+function computeTotal(price, tax)
+{
+var total;
+
+    total= price+tax;
+
+    return total;
+}
+
+function convertStateToTaxRate(inState)
+{
+var taxrate;
+
+    if (inState.value=="NM")
+    {
+	    taxrate=0.075;
+    }
+    else if (inState.value=="NY")
+    {
+	taxrate=0.09;	
+    }
+    else if (inState.value=="CA")
+    {
+	taxrate=0.10;
+    }
+    else
+    {
+	taxrate=0;
+    }
+
+    return taxrate;
+}
+
+function convertItemToPrice(inItem)
+{
+var price;
+
+    if (inItem.value=="shirts")
+    {
+	    price=10;
+    }
+    else if (inItem.value=="pants")
+    {
+	    price=20;
+    }
+    else if (inItem.value=="shoes")
+    {
+	    price=5;
+    }
+    else
+    {
+    	price=0
+    }
+
+    return price;
+}
+
+function calcSales()
+{
+//DECLARE VARIABLES
+var price,taxrate,tax,total;
+
+// INPUT
+    taxrate = convertStateToTaxRate(inState);
+    price   = convertItemToPrice(inItem);
+//PROCESSING
+    tax   = computeTax(price,taxrate);
+    total = computeTotal(price,tax);
+
+//OUTPUT
+    spTax.innerHTML   = tax;
+    spTotal.innerHTML = total;
+}
+</script>
+<style>
+</style>
+</head>
+<body>
+<span>Sales Calculator</span><br><br>
+<span>Enter Item</span>
+<select id="inItem">
+<option>shirts</option>
+<option>pants</option>
+<option>shoes</option>
+</select>
+<br/>
+<span>Enter State (2-Letter Code):</span>
+<select id="inState">
+<option>NM</option>
+<option>NY</option>
+<option>CA</option>
+</select>
+<br/>
+<span>Sales Tax:$</span><span id="spTax"></span><br/>
+<span>Totalw/Tax:$</span><span id="spTotal"></span><br/>
+<input type="button" value="Calculate Sales" onClick="calcSales()"/><br/>
+<a href="index.html">Home</a>
+</body>
+</html>
+```
+
+# REVIEW: FOR LOOP FOR THE POWER FUNCTION
+``` javascript
+<!doctype html>
+<html>
+<head>
+<script>
+function calcPower()
+{
+var x,y,answer,i; // i keeps track of how many times the body repeats
+
+// input
+x = parseFloat(inX.value);
+y = parseFloat(inY.value);
+
+// processing
+answer=1; // for loops involving mult. set answer=1 initially
+
+for (i=0; i<x; i=i+1)
+{
+    answer=answer*y;
+}
+
+// output
+spAnswer.innerHTML=answer;
+}
+</script>
+</head>
+<body>
+Y^X<br />
+<span>X? </span><input id="inX" type="text" /><br />
+<span>Y? </span><input id="inY" type="text" /><br />
+<span>Answer:</span><span id="spAnswer"></span><br />
+<input type="button" value="Click Me" onClick="calcPower()" />
+</body>
+</html>
+```
+ 
+# SELF-TEST 3.  CONVERT A FOR-BLOCK INTO A FUNCTION
+## Step 1. Find a block of code that you want to turn into a function
+``` javascript
+answer=1; // for loops involving mult. set answer=1 initially
+
+for (i=0; i<x; i=i+1)
+{
+    answer=answer*y;
+}
+```
+
+## Step 2. Determine a function name
+`?`
+
+## Step 3. Determine input parameters
+`?`
+
+## Step 4. Create the function skeleton
+`?`
+
+## Step 5. Copy the block of code (from step 1) into the function body
+`?`
+
+## Step 6. Declare any variables that are not parameters
+`?`
+
+## Step 7. Return a result
+`?`
+
+## Step 8. Replace block of code with function call
+`?`
+ 
+# SOLUTION SELF-TEST 3.  CONVERT A FOR-BLOCK INTO A FUNCTION
+## Step 1. Find a block of code that you want to turn into a function
+``` javascript
+answer=1; // for loops involving mult. set answer=1 initially
+
+for (i=0; i<x; i=i+1)
+{
+    answer=answer*y;
+}
+```
+
+## Step 2. Determine a function name
+``` javascript
+computePower
+```
+
+## Step 3. Determine input parameters
+``` javascript
+x,y
+```
+
+## Step 4. Create the function skeleton
+``` javascript
+function computePower(x,y)
+{
+}
+```
+
+## Step 5. Copy the block of code (from step 1) into the function body
+``` javascript
+function computePower(x,y)
+{
+answer=1; // for loops involving mult. set answer=1 initially
+
+for (i=0; i<x; i=i+1)
+{
+    answer=answer*y;
+}
+}
+```
+
+## Step 6. Declare any variables that are not parameters
+``` javascript
+function computePower(x,y)
+{
+var answer, i;
+answer=1; // for loops involving mult. set answer=1 initially
+
+for (i=0; i<x; i=i+1)
+{
+    answer=answer*y;
+}
+}
+```
+
+## Step 7. Return a result
+``` javascript
+function computePower(x,y)
+{
+var i, answer;
+answer=1; // for loops involving mult. set answer=1 initially
+
+for (i=0; i<x; i=i+1)
+{
+    answer=answer*y;
+}
+return answer;
+}
+```
+
+## Step 8. Replace block of code with function call
+``` javascript
+answer=computePower(x,y);
+```
+ 
+# ENTIRE CODE: CONVERTING FOR-LOOP INTO POWER FUNCTION
+``` javascript
+<!doctype html>
+<html>
+<head>
+<script>
+function computePower(x,y)
+{
+var answer,i;
+answer=1; // for loops involving mult. set answer=1 initially
+
+for (i=0; i<x; i=i+1)
+{
+    answer=answer*y;
+}
+return answer;
+}
+
+function calcPower()
+{
+var x,y,answer,i; // i keeps track of how many times the body repeats
+
+// input
+x = parseFloat(inX.value);
+y = parseFloat(inY.value);
+
+// processing
+answer=computePower(x,y);
+
+// output
+spAnswer.innerHTML=answer;
+}
+</script>
+</head>
+<body>
+Y^X<br />
+<span>X? </span><input id="inX" type="text" /><br />
+<span>Y? </span><input id="inY" type="text" /><br />
+<span>Answer:</span><span id="spAnswer"></span><br />
+<input type="button" value="Click Me" onClick="calcPower()" />
+</body>
+</html>
+```
+
+# REVIEW: WHILE LOOP FOR THE POWER FUNCTION
+``` javascript
+<!doctype html>
+<html>
+<head>
+<script>
+function calcPower()
+{
+var x,y,answer,i; // i keeps track of how many times the body repeats
+
+// input
+x = parseFloat(inX.value);
+y = parseFloat(inY.value);
+
+// processing
+answer=1; // for loops involving mult. set answer=1 initially
+
+i=0;
+while (i<x)
+{
+    answer=answer*y;
+    i=i+1;
+}
+
+// output
+spAnswer.innerHTML=answer;
+}
+</script>
+</head>
+<body>
+Y^X<br />
+<span>X? </span><input id="inX" type="text" /><br />
+<span>Y? </span><input id="inY" type="text" /><br />
+<span>Answer:</span><span id="spAnswer"></span><br />
+<input type="button" value="Click Me" onClick="calcPower()" />
+</body>
+</html>
+``` 
+
+# SELF-TEST 4.  CONVERT A WHILE-BLOCK INTO A FUNCTION
+## Step 1. Find a block of code that you want to turn into a function
+``` javascript
+answer=1; // for loops involving mult. set answer=1 initially
+
+i=0;
+while (i<x)
+{
+    answer=answer*y;
+    i=i+1;
+}
+```
+
+## Step 2. Determine a function name
+`?`
+
+## Step 3. Determine input parameters
+`?`
+
+## Step 4. Create the function skeleton
+`?`
+
+## Step 5. Copy the block of code (from step 1) into the function body
+`?`
+
+## Step 6. Declare any variables that are not parameters
+`?`
+
+## Step 7. Return a result
+`?`
+
+## Step 8. Replace block of code with function call
+`?`
+ 
+# SELF-TEST 4.  CONVERT A WHILE-BLOCK INTO A FUNCTION
+## Step 1. Find a block of code that you want to turn into a function
+``` javascript
+answer=1; // for loops involving mult. set answer=1 initially
+
+i=0;
+while (i<x)
+{
+    answer=answer*y;
+    i=i+1;
+}
+```
+
+## Step 2. Determine a function name
+`computePower
+
+## Step 3. Determine input parameters
+`x,y`
+
+## Step 4. Create the function skeleton
+``` javascript
+function computePower(x, y)
+{
+}
+```
+## Step 5. Copy the block of code (from step 1) into the function body
+``` javascript
+function computePower(x, y)
+{
+answer=1; // for loops involving mult. set answer=1 initially
+
+i=0;
+while (i<x)
+{
+    answer=answer*y;
+    i=i+1;
+}
+}
+```
+
+## Step 6. Declare any variables that are not parameters
+``` javascript
+function computePower(x, y)
+{
+var i, answer;
+
+answer=1; // for loops involving mult. set answer=1 initially
+
+i=0;
+while (i<x)
+{
+    answer=answer*y;
+    i=i+1;
+}
+}
+```
+
+## Step 7. Return a result
+``` javascript
+function computePower(x, y)
+{
+var answer, i;
+
+answer=1; // for loops involving mult. set answer=1 initially
+
+i=0;
+while (i<x)
+{
+    answer=answer*y;
+    i=i+1;
+}
+
+return answer;
+}
+```
+
+## Step 8. Replace block of code with function call
+``` javascript
+answer=computePower(x,y);
+```
+
+ 
+# Entire Code: Converting While-Loop into Power Function
+``` javascript
+<!doctype html>
+<html>
+<head>
+<script>
+function computePower(x,y)
+{
+var answer,i;
+answer=1; // for loops involving mult. set answer=1 initially
+
+i=0;
+while (i<x)
+{
+    answer=answer*y;
+    i=i+1;
+}
+return answer;
+}
+function calcPower()
+{
+var x,y,answer,i; // i keeps track of how many times the body repeats
+
+// input
+x = parseFloat(inX.value);
+y = parseFloat(inY.value);
+
+// processing
+answer=computePower(x,y);
+
+// output
+spAnswer.innerHTML=answer;
+}
+</script>
+</head>
+<body>
+Y^X<br />
+<span>X? </span><input id="inX" type="text" /><br />
+<span>Y? </span><input id="inY" type="text" /><br />
+<span>Answer:</span><span id="spAnswer"></span><br />
+<input type="button" value="Click Me" onClick="calcPower()" />
+</body>
+</html>
+
+ 
+Review: Do-While Loop for the Power Function
+<!doctype html>
+<html>
+<head>
+<script>
+function calcPower()
+{
+var x,y,answer,i; // i keeps track of how many times the body repeats
+
+// input
+x = parseFloat(inX.value);
+y = parseFloat(inY.value);
+
+// processing
+answer=1; // for loops involving mult. set answer=1 initially
+
+i=0;
+do
+{
+    answer=answer*y;
+    i=i+1;
+} while (i<x);
+
+// output
+spAnswer.innerHTML=answer;
+}
+</script>
+</head>
+<body>
+Y^X<br />
+<span>X? </span><input id="inX" type="text" /><br />
+<span>Y? </span><input id="inY" type="text" /><br />
+<span>Answer:</span><span id="spAnswer"></span><br />
+<input type="button" value="Click Me" onClick="calcPower()" />
+</body>
+</html>
+```
+
+# SELF-TEST 5.  CONVERT A DO-WHILE-BLOCK INTO A FUNCTION
+## Step 1. Find a block of code that you want to turn into a function
+``` javascript
+answer=1; // for loops involving mult. set answer=1 initially
+
+i=0;
+do
+{
+    answer=answer*y;
+    i=i+1;
+} while (i<x);
+```
+
+## Step 2. Determine a function name
+``` javascript
+computePower
+```
+
+## Step 3. Determine input parameters
+``` javascript
+x, y
+```
+
+## Step 4. Create the function skeleton
+``` javascript
+function computePower(x, y)
+{
+}
+```
+
+## Step 5. Copy the block of code (from step 1) into the function body
+``` javascript
+function computePower(x, y)
+{
+answer=1; // for loops involving mult. set answer=1 initially
+
+i=0;
+do
+{
+    answer=answer*y;
+    i=i+1;
+} while (i<x);
+}
+```
+
+## Step 6. Declare any variables that are not parameters
+``` javascript
+function computePower(x, y)
+{
+var answer, i;
+answer=1; // for loops involving mult. set answer=1 initially
+
+i=0;
+do
+{
+    answer=answer*y;
+    i=i+1;
+} while (i<x);
+}
+```
+
+## Step 7. Return a result
+``` javascript
+function computePower(x, y)
+{
+var i, answer;
+answer=1; // for loops involving mult. set answer=1 initially
+
+i=0;
+do
+{
+    answer=answer*y;
+    i=i+1;
+} while (i<x);
+
+return answer;
+}
+```
+
+## Step 8. Replace block of code with function call
+``` javascript
+answer=computePower(x,y);
+``` 
+
+# Entire Code: Converting Do-While Loop into Power Function
+``` javascript
+<!doctype html>
+<html>
+<head>
+<script>
+function computePower(x,y)
+{
+var answer,i;
+answer=1; // for loops involving mult. set answer=1 initially
+
+i=0;
+do
+{
+    answer=answer*y;
+    i=i+1;
+} while (i<x);
+return answer;
+}
+
+function calcPower()
+{
+var x,y,answer,i; // i keeps track of how many times the body repeats
+
+// input
+x = parseFloat(inX.value);
+y = parseFloat(inY.value);
+
+// processing
+answer=computePower(x,y);
+
+// output
+spAnswer.innerHTML=answer;
+}
+</script>
+</head>
+<body>
+Y^X<br />
+<span>X? </span><input id="inX" type="text" /><br />
+<span>Y? </span><input id="inY" type="text" /><br />
+<span>Answer:</span><span id="spAnswer"></span><br />
+<input type="button" value="Click Me" onClick="calcPower()" />
+</body>
+</html>
+```
