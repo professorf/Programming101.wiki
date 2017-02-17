@@ -22,3 +22,72 @@ function function_name(parameter 1, parameter2, … parameterN)
 return //variable;
 }
 ```
+
+# The General Procedure for Converting a Block of Code into a Function
+
+Just review the steps for now, we’ll go over them in detail next:
+
+1.	Find a block of code that you want to turn into a function.  Usually this is a block of code that you find yourself repeating over and over, or a block of code that you can imagine repeating.
+2.	Determine a function name. Ask yourself, what does this block of code do?
+3.	Determine the input parameters. Remember parameters are like starting ingredients. The trick is to notice that any variable that does not appear somewhere on the left-side of an equation (left-side of an equals sign), is an input parameter.
+4.	Create the skeleton function. This is the function with the function name and input parameters, but without a body—nothing between the braces { and }.
+5.	Copy the block of code (from step 1) into the function body
+6.	Declare any variables that are not parameters
+7.	Return a result.  Usually the last variable in an equation.
+8.	Replace block of code with a function call.
+
+# HOW TO MAKE A BLOCK OF CODE A FUNCTION: ONE LINE EXAMPLE
+
+## Step 1. Find a block of code that you want to turn into a function
+``` javascript
+tax=price*taxrate;
+```
+
+## Step 2. Determine a function name
+``` javascript
+computeTax
+```
+
+## Step 3. Determine input parameters
+``` javascript
+price, taxrate
+```
+
+## Step 4. Create the function skeleton
+``` javascript
+function computeTax(price, taxrate)
+{
+}
+```
+
+## Step 5. Copy the block of code (from step 1) into the function body
+``` javascript
+function computeTax(price, taxrate)
+{
+tax=price*taxrate;
+}
+```
+
+## Step 6. Declare any variables that are not parameters
+``` javascript
+function computeTax(price, taxrate)
+{
+var tax;
+tax=price*taxrate;
+}
+```
+
+## Step 7. Return a result
+``` javascript
+function computeTax(price, taxrate)
+{
+var tax;
+tax=price*taxrate;
+return tax;
+}
+```
+
+## Step 8. Replace block of code with function call
+``` javascript
+tax=computeTax(price,taxrate)
+```
