@@ -747,3 +747,119 @@ spTotal.innerHTML=total;
 </body>
 </html>
 ```
+
+# HOW TO MAKE A BLOCK OF CODE A FUNCTION: IF EXAMPLE
+## Step 1. Find a block of code that you want to turn into a function
+``` javascript
+if (inState.value=="NM")
+{
+	taxrate=0.075;
+}
+else if (inState.value=="NY")
+{
+	taxrate=0.09;	
+}
+else if (inState.value=="CA")
+{
+	taxrate=0.10;
+}
+else
+{
+	taxrate=0;
+}
+```
+
+## Step 2. Determine a function name
+``` javascript
+convertStateToTaxRate
+```
+
+## Step 3. Determine input parameters
+``` javascript
+inState 
+```
+(because it does not appear in any equations! In a comparison, yes, but not an equation)
+
+## Step 4. Create the function skeleton
+``` javascript
+function convertStateToTaxRate(inState)
+{
+}
+```
+
+## Step 5. Copy the block of code (from step 1) into the function body
+``` javascript
+function convertStateToTaxRate(inState)
+{
+if (inState.value=="NM")
+{
+	taxrate=0.075;
+}
+else if (inState.value=="NY")
+{
+	taxrate=0.09;	
+}
+else if (inState.value=="CA")
+{
+	taxrate=0.10;
+}
+else
+{
+	taxrate=0;
+}
+}
+```
+
+## Step 6. Declare any variables that are not parameters
+``` javascript
+function convertStateToTaxRate(inState)
+{
+var taxrate;
+if (inState.value=="NM")
+{
+	taxrate=0.075;
+}
+else if (inState.value=="NY")
+{
+	taxrate=0.09;	
+}
+else if (inState.value=="CA")
+{
+	taxrate=0.10;
+}
+else
+{
+	taxrate=0;
+}
+}
+```
+
+## Step 7. Return a result
+``` javascript
+function convertStateToTaxRate(inState)
+{
+var taxrate;
+if (inState.value=="NM")
+{
+	taxrate=0.075;
+}
+else if (inState.value=="NY")
+{
+	taxrate=0.09;	
+}
+else if (inState.value=="CA")
+{
+	taxrate=0.10;
+}
+else
+{
+	taxrate=0;
+}
+return taxrate;
+}
+```
+
+## Step 8. Replace block of code with function call
+``` javascript
+taxrate= convertStateToTaxRate(inState);
+```
