@@ -261,3 +261,32 @@ spTotal.innerHTML=total;
 </body>
 </html>
 ```
+
+# SELF-TEST 1.  CONVERT A SINGLE LINE OF CODE INTO A FUNCTION
+
+## Step 1. Find a block of code that you want to turn into a function
+``` javascript
+total=price+tax;
+```
+
+## Step 2. Determine a function name
+`?`
+
+## Step 3. Determine input parameters
+`?`
+
+## Step 4. Create the function skeleton
+`?`
+
+## Step 5. Copy the block of code (from step 1) into the function body
+`?`
+
+## Step 6. Declare any variables that are not parameters
+`?`
+
+## Step 7. Return a result
+`?`
+
+## Step 8. Replace block of code with function call
+`?`
+
