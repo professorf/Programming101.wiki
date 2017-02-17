@@ -91,3 +91,173 @@ return tax;
 ``` javascript
 tax=computeTax(price,taxrate)
 ```
+
+# ONE-LINE EXAMPLE: BEFORE (scroll down for after)
+
+``` javascript
+<!doctype html>
+<html>
+<head>
+<script>
+
+
+
+
+
+
+function calcSales()
+{
+var price,taxrate,tax,total;//DECLARE VARIABLES
+// INPUT
+if (inState.value=="NM")
+{
+	taxrate=0.075;
+}
+else if (inState.value=="NY")
+{
+	taxrate=0.09;	
+}
+else if (inState.value=="CA")
+{
+	taxrate=0.10;
+}
+else
+{
+	taxrate=0;
+}
+if (inItem.value=="shirts")
+{
+	price=10;
+}
+else if(inItem.value=="pants")
+{
+	price=20;
+}
+else if(inItem.value=="shoes")
+{
+	price=5;
+}
+else
+{
+	price=0
+}
+//PROCESSING
+tax=price*taxrate;
+total=price+tax;
+
+//OUTPUT
+spTax.innerHTML=tax;
+spTotal.innerHTML=total;
+}
+</script>
+<style>
+</style>
+</head>
+<body>
+<span>Sales Calculator</span><br><br>
+<span>Enter Item</span>
+<select id="inItem">
+<option>shirts</option>
+<option>pants</option>
+<option>shoes</option>
+</select>
+<br/>
+<span>Enter State (2-Letter Code):</span>
+<select id="inState">
+<option>NM</option>
+<option>NY</option>
+<option>CA</option>
+</select>
+<br/>
+<span>Sales Tax:$</span><span id="spTax"></span><br/>
+<span>Totalw/Tax:$</span><span id="spTotal"></span><br/>
+<input type="button" value="Calculate Sales" onClick="calcSales()"/><br/>
+<a href="index.html">Home</a>
+</body>
+</html>
+```
+
+# ONE-LINE EXAMPLE: AFTER
+
+``` javascript
+<!doctype html>
+<html>
+<head>
+<script>
+function computeTax(price,taxrate)
+{
+var tax;
+tax=price*taxrate;
+return tax;
+}
+function calcSales()
+{
+var price,taxrate,tax,total;//DECLARE VARIABLES
+// INPUT
+if (inState.value=="NM")
+{
+	taxrate=0.075;
+}
+else if (inState.value=="NY")
+{
+	taxrate=0.09;	
+}
+else if (inState.value=="CA")
+{
+	taxrate=0.10;
+}
+else
+{
+	taxrate=0;
+}
+if (inItem.value=="shirts")
+{
+	price=10;
+}
+else if(inItem.value=="pants")
+{
+	price=20;
+}
+else if(inItem.value=="shoes")
+{
+	price=5;
+}
+else
+{
+	price=0
+}
+//PROCESSING
+tax=computeTax(price,taxrate);
+total=price+tax;
+
+//OUTPUT
+spTax.innerHTML=tax;
+spTotal.innerHTML=total;
+}
+</script>
+<style>
+</style>
+</head>
+<body>
+<span>Sales Calculator</span><br><br>
+<span>Enter Item</span>
+<select id="inItem">
+<option>shirts</option>
+<option>pants</option>
+<option>shoes</option>
+</select>
+<br/>
+<span>Enter State (2-Letter Code):</span>
+<select id="inState">
+<option>NM</option>
+<option>NY</option>
+<option>CA</option>
+</select>
+<br/>
+<span>Sales Tax:$</span><span id="spTax"></span><br/>
+<span>Totalw/Tax:$</span><span id="spTotal"></span><br/>
+<input type="button" value="Calculate Sales" onClick="calcSales()"/><br/>
+<a href="index.html">Home</a>
+</body>
+</html>
+```
