@@ -4,15 +4,12 @@ This is an Action, Reaction document. #'d items refer to actions and pictures re
 ![](https://github.com/professorf/Programming101/blob/master/Step1.1.png)
 
 2. Click on the Hover over the Download Visual Studio button and click on Community
-![](https://github.com/professorf/Programming101/blob/master/Step1.2.png)
-
-3. Click on the Free Download button
 ![](https://github.com/professorf/Programming101/blob/master/Step1.3.png)
 
-4. Click the Save button
+3. Click the Save button
 ![](https://github.com/professorf/Programming101/blob/master/Step1.4.png)
 
-5. Click the Run button
+4. Click the Run button
 ![](https://github.com/professorf/Programming101/blob/master/Step1.5.png)
 
 6. Click on the Custom radio button
