@@ -3,7 +3,7 @@ This is an Action, Reaction document. #'d items refer to actions and pictures re
 1. Open up a browser and go to https://www.visualstudio.com/vs/
 ![](https://github.com/professorf/Programming101/blob/master/Step1.1.png)
 
-2. Click on the Download Visual Studio button
+2. Click on the Hover over the Download Visual Studio button and click on Community
 ![](https://github.com/professorf/Programming101/blob/master/Step1.2.png)
 
 3. Click on the Free Download button
