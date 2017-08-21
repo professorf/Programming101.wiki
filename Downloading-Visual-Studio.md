@@ -6,16 +6,13 @@ This is an Action, Reaction document. #'d items refer to actions and pictures re
 2. Click on the Hover over the Download Visual Studio button and click on Community
 ![](https://github.com/professorf/Programming101/blob/master/Step1.3.png)
 
-3. Click the Save button
-![](https://github.com/professorf/Programming101/blob/master/Step1.4.png)
-
-4. Click the Run button
+3. Click the Run button
 ![](https://github.com/professorf/Programming101/blob/master/Step1.5.png)
 
-6. Click on the Custom radio button
+4. Click on the Custom radio button
 ![](https://github.com/professorf/Programming101/blob/master/Step1.6.png)
 
-7. Click on the Next button
+5. Click on the Next button
 ![](https://github.com/professorf/Programming101/blob/master/Step1.7.png)
 
 8. Click the checkboxes: Microsoft SQL Server Data Tools, Universal Windows App Development Tools, and Cross Platform  Mobile Development. This will automatically check other boxes as well, but make sure your screen looks like:
