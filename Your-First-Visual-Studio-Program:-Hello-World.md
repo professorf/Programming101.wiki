@@ -4,10 +4,10 @@
 2. Hover over File — New — Project…
 ![](https://github.com/professorf/Programming101/blob/master/Step1.2a.png)
 
-3. Click the Project… menu item
+3. Click the Project… menu item, Then in the Pop-Up, select Web > Previous Versions > ASP.NET Empty Website
 ![](https://github.com/professorf/Programming101/blob/master/Step1.3a.png)
 
-4. Change Website1 to Homework1 (and REMEMBER THE FILE LOCATION, YOU'LL NEED THIS FOR SUBMISSION)
+4. Change the Name: to Homework1 (and REMEMBER THE FILE LOCATION, YOU'LL NEED THIS FOR SUBMISSION)
 ![](https://github.com/professorf/Programming101/blob/master/Step1.4a.png)
 
 5. Click the OK button
