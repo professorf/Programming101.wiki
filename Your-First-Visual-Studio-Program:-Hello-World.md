@@ -1,10 +1,10 @@
 1. Start up Visual Studio (the first time you start up, you will have to log in—not shown)
 ![](https://github.com/professorf/Programming101/blob/master/Step1.1a.png)
 
-2. Hover over File — New — Website…
+2. Hover over File — New — Project…
 ![](https://github.com/professorf/Programming101/blob/master/Step1.2a.png)
 
-3. Click the Website… menu item
+3. Click the Project… menu item
 ![](https://github.com/professorf/Programming101/blob/master/Step1.3a.png)
 
 4. Change Website1 to Homework1 (and REMEMBER THE FILE LOCATION, YOU'LL NEED THIS FOR SUBMISSION)
